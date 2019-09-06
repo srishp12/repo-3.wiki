@@ -20,7 +20,7 @@
 |7.number of chocolates to be wrapped in single wrap?                | 1     |   -      |     -   | yes         |
 |8.should the machine work on electricity or power backup?               |electricity      |    yes     |  -      |   -       
 |9.should it be displayed?               |  yes    |   -      |     yes   |  -        |
-|10.                |      |         |        |          |
+|10.what should be the adjustable speed?                |      |         |        |          |
 |                |      |         |        |          |
 |                |     |          |        |          |
 ## Identify client's objectives 
@@ -31,4 +31,18 @@
 |2.   |automaticty    |
 |3.   |user friendly  |
 |4.   |portability    |
+## 1.2 Priortize the identified design objectives
+### Priority among various objectives is set through a technique called pair-wise comparison chart(PCC)
+|objectives|hygiene|automaticity|user-friendly|portabilty|
+|----------|-------|------------|-------------|----------|
+|hygiene   |-      |1           |          1  |   1       |
+|automaticity|   0  |      -       |     0       |   1      |
+|user-friendly|  0  |       1      |     -       |    1      |
+|portabilty|     0  |        0     |      0      |     -     |
+## Rank the objectives in order of decreasing value of importance and the list is
+       1.hygiene 
+       2.user-friendly
+       3.automaticity
+       4.portability
+## Based on the information gathered through interaction with client ,initial survey and completing phase1.1 the problem definition is formulated as follows
 
