@@ -45,4 +45,11 @@
        3.automaticity
        4.portability
 ## Based on the information gathered through interaction with client ,initial survey and completing phase1.1 the problem definition is formulated as follows
+### Problem definition version 1.1
+ Design a hygienic machine which is power saving and automatic
+### 1.3 Identify constraints
+   1. maximum budget is 4000
+   2.metal body
+  3.
+
 
