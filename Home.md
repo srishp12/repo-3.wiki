@@ -48,8 +48,22 @@
 ### Problem definition version 1.1
  Design a hygienic machine which is power saving and automatic
 ### 1.3 Identify constraints
-   1. maximum budget is 4000
-   2.metal body
-  3.
+1. maximum budget is 4000
+2. metal body
+3. 2ft by 3ft is the dimension
+### problem definition version 1.2
+design a hygienic chocolate wrapping machine of budget within 4000 and the dimension should be 2ft by 3ft and the machine should be automatic and power saving with a metal body 
+ 
+### 1.3 establish functions
+ 
+1. content's display
+2. order remainder
+3. order wrapping
+
+### problem definition version 1.3
+to design a hygienic chocolate wrapping machine with the budget of 4000 and the machine should be automatic with a metal body and displayed to show the contents and remainder of orders which is capable of wrapping
+
+  
+
 
 
